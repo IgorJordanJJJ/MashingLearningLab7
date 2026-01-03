@@ -26,6 +26,7 @@ wheels/
 *.txt
 *.pth
 *.pkl
+*.npz
 
 # Jupyter Notebook
 .ipynb_checkpoints
